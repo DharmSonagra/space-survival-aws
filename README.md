@@ -65,11 +65,17 @@ The following policy allows public visitors to read objects stored in the websit
 ## 📸 Project Screenshots
 
 ### 1. Space Survival Game
+
 <img width="1920" height="1112" alt="aws" src="https://github.com/user-attachments/assets/38e3ebe8-3185-4324-a182-eda5b27ea462" />
+
 ### 2. Amazon S3 Bucket Configuration
+
 <img width="1900" height="866" alt="s3" src="https://github.com/user-attachments/assets/77c3c2e1-1cca-4825-922d-30af12b73a3f" />
+
 ### 3. Troubleshooting AWS Access Denied Error
+
 <img width="1917" height="871" alt="error" src="https://github.com/user-attachments/assets/073b690b-9bae-4dfb-8635-8764894971bf" />
+
 ## 📚 What I Learned
 
 Through this hands-on project, I learned:
