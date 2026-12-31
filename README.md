@@ -65,7 +65,10 @@ The following policy allows public visitors to read objects stored in the websit
 ## 📸 Project Screenshots
 
 ### 1. Space Survival Game
-<a href=""D:\aws project\space survival\aws.webp"">
+<p align="center">
+  <img src=""D:\aws project\space survival\aws.webp"" alt="App Screenshot" width="400">
+</p>
+
 ### 2. Amazon S3 Bucket Configuration
 
 
